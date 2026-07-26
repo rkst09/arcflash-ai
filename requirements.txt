@@ -1,0 +1,6 @@
+﻿streamlit
+openai
+pandapower
+pymupdf
+fpdf2
+pandas
