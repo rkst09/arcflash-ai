@@ -104,7 +104,7 @@ Rules:
 
 
 def extract_network(png_bytes):
-    client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+    client = OpenAI(api_key=st.secrets.get("OPENAI_API_KEY", os.environ.get("OPENAI_API_KEY")))
     b64 = base64.standard_b64encode(png_bytes).decode("utf-8")
     response = client.chat.completions.create(
         model="gpt-4o",
